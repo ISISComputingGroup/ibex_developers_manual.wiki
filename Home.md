@@ -8,4 +8,4 @@
 >
 > ---
 >
-> At the time of migration (May 2025), this page was moved to a page titled **["IBEX Developer's Manual"](https://isiscomputinggroup.github.io/ibex_developers_manual/index)** in the new manual.
+> At the time of migration (May 2025), the homepage was moved to a page titled **["IBEX Developer's Manual"](https://isiscomputinggroup.github.io/ibex_developers_manual/index)** in the new manual. This page's content was moved to the **["Overview"](https://isiscomputinggroup.github.io/ibex_developers_manual/Overview.html)** page.
