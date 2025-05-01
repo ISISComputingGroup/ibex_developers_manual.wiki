@@ -1,5 +1,11 @@
-> [Wiki](Home) > [The Backend System](The-Backend-System) > [Nicos](Nicos) > NICOS Commands
 
-IBEX interacts with the NICOS back-end using pre-defined commands that are sent to the NICOS daemon via ZeroMQ. These are formatted in JSON as [`command`, [`arg_1`, ... , `arg_n`] ].
-
-You can find the available commands in `EPICS\ISIS\ScriptServer\master\nicos\services\daemon\handler.py`
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["NICOS Commands"](https://isiscomputinggroup.github.io/ibex_developers_manual/system_components/nicos/NICOS-commands)** in the new manual.

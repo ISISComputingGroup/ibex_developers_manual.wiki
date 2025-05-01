@@ -1,20 +1,11 @@
-> [Wiki](Home) ▸ [[High Level Architectural Design]] ▸ **Database Schemas**
 
-This document describes the high level design for IBEX. Eventually there should be outlines of the architectural design for each part of the high level design.
-
-### Experiment Details Database
-
-![Experiment Details Database](architectural_design/images/Database-Schemas/experiment_details_database.png)
-
-### IOC Database
-
-![IOC Database](architectural_design/images/Database-Schemas/ioc_database.png)
-
-### Message Log Database
-
-![Message Log Database](architectural_design/images/Database-Schemas/message_log_database.png)
-
-### Notes
-
-The figures are made in [Visio](https://products.office.com/en-gb/visio/flowchart-software), and are stored in the images folder when you check out the Wiki.
-
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["Database Schemas"](https://isiscomputinggroup.github.io/ibex_developers_manual/system_components/mysql/Database-Schemas)** in the new manual.

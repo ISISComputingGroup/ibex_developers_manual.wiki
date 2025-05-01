@@ -1,20 +1,11 @@
-> [Wiki](Home) > [Processes](Processes) > [Sprint Retrospective](Sprint-Retrospective)
 
-Sprint retrospective is the time where we think about how well the last sprint went.
-
-### Preparation
-
-1. Order any conversations in the retrospective channel so that we can talk about similar things at the same time
-
-### During
-
-* Discuss items from the last sprint retrospective
-  * Are we implementing them?
-  * Are we happy with how implementing them went?
-* Discuss items on the list
-* Discuss what made people mad, sad and glad during the sprint
-
-### After
-
-1. Write up the meeting on the [notes page](Retrospective-Notes)
-1. Do any actions or update any documentation
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["Sprint Review & Retrospective"](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/meetings/Sprint-Review-and-Retro)** in the new manual.

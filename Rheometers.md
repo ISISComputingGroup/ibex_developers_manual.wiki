@@ -1,5 +1,11 @@
-> [Wiki](Home) > [The Backend System](The-Backend-System) > [Specific Device IOC](Specific-Device-IOC) > [Rheometers](Rheometers)
 
-A rheometer is a laboratory device used to measure the way in which a liquid, suspension or slurry flows in response to applied forces.
-
-- [Couette Cell](Couette-Cell)
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["Rheometers"](https://isiscomputinggroup.github.io/ibex_developers_manual/specific_iocs/Rheometers)** in the new manual.

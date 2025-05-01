@@ -1,5 +1,7 @@
-> [Wiki](Home) > [The Backend System](The-Backend-System) > [Specific Device IOC](Specific-Device-IOC) > [Partially Supported Devices](Partially-Supported-Devices)
 
-These are devices which we have in our EPICs tree but we don't really support them fully yet. This is usually because it was code we were asked to run by a third party.
-
-- [Ferro-Magnetic Resonance equipment](Ferro-Magnetic_Resonance_equipment)
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.

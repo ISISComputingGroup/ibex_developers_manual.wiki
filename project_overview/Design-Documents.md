@@ -1,21 +1,11 @@
-> [Wiki](Home) > [Project overview](Project-Overview) > [Design documents](Design-Documents)
 
-### Script Server
-
-[Script Server Back End Design Document](Script-Server-Back-End-Design-Document)
-
-[Script Server Front End Design Document](Script-Server-Front-End-Design-Document)
-
-### GUI
-
-[Configuration & Component Architecture](Configuration-and-Component-Architecture)
-
-### Reflectometers
-
-[Reflectometers](Reflectometers)
-
-### Devices
-
-[Muon Active Compensation](Muon-Active-Compensation)
-
-[In situ DSC](In-Situ-DSC)
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["Script Server design documents"](https://isiscomputinggroup.github.io/ibex_developers_manual/system_components/nicos/Design-Documents)** in the new manual.

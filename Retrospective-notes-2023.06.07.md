@@ -1,15 +1,11 @@
-| Chair      | Timekeeper | Note Taker |
-| :--------   | :---------: | ----------: |
-| HC | LC | NR |
 
-## Items from last retrospective:
-
-### People other than KB leading sprint planning
-- Meeting instructions will be updated.
-- People are interested in trying to run the meeting.
-
-## Items from this retrospective:
-
-### Other Comments
-- Sprint progressed better than expected.
-- Check if on-site rota needs to be balanced better.
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["Retrospective Notes"](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/Retrospective-Notes)** in the new manual.

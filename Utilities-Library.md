@@ -1,10 +1,11 @@
-The `utilities` support module contains some C/C++ functions useful to IOC and support module developers
 
-## putDbAndWait
-
-This is based on `dbtpn` from the epics base `dbNotify.c`. It allows setting a PV from within C/C++ and waiting for a completion callback, if you do not need such a callback then using `dbNameToAddr` and `dbPutField` is sufficient.
-```
-putDbAndWait(const std::string& pvName, const void *value, double timeout)
-```
-`value` is interpreted as appropriate for the data type of `pvName`
-  
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["Utilities Library"](https://isiscomputinggroup.github.io/ibex_developers_manual/iocs/tools/Utilities-Library)** in the new manual.

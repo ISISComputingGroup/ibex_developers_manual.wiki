@@ -1,25 +1,7 @@
-## Code base running in Python 2 and Python 3
 
-| Python 2| Python 3|
-| ------ | ----  |
-| OPI scripts | Genie Python |
-| IOC log server test scripts | Script Server |
-| | Script Generator |
-| | Block Server to Kafka |
-| | Database Server |
-| | IBEX utils |
-| | System tests |
-| | Instrument Scripts
-| | Reflectometry Server
-| | Device Emulators |
-| | Block Server |
-| | Remote IOC server |
-| | IOC Testing Framework |
-| | EPICS utils |
-| | Archiver Access |
-| | IBEX wiki check |
-| | Collision Avoidance Monitor |
-| | Upgrade Scripts |
-| | Vms journal converter |
-| | Device Generator | 
-| | Squish tests | 
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.

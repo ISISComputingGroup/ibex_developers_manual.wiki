@@ -1,23 +1,11 @@
-> [Wiki](Home) > [Processes](Processes) > [Prioritisation of tickets](Prioritisation-of-Tickets)
 
-We are presently not ordering tickets to a finer detail than high/medium/low, and this is often based on overarching priorities brought in by stakeholder managers, and the group generally.
-
-These are notes on prioritisation this is not an ordered list yet:
-
- - Stops Instrument running
- - Impairs running instrument
- - Needed for user program Now
- - Needed for user program soon
- - Needed for commissioning program Now
- - Needed for commissioning program soon
- - Maintenance helper
- - Instrument scientist requested feature enhancement
- - User requested feature enhancement
- - Operations requested feature enhancement
- - Dev requested feature enhancement
- - New functionality (e.g. script server)
-
-Plus categories
- - Instrument is pure IBEX
- - Instrument is pure SECI
- - Instrument feature could work in SECI but is IBEX instrument
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["Prioritisation of tickets"](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/pm/Prioritisation-of-Tickets)** in the new manual.

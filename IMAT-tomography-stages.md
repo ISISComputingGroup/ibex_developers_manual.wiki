@@ -1,6 +1,11 @@
-# Switching motor resolutions
 
-To switch between different resolutions on IMAT's tomography stages, you need to:
-- Stop the galil_08 ioc
-- Copy the contents of either `C:\instrument\var\autosave\galil_08_2_axis` or `C:\instrument\var\autosave\galil_08_3_axis` into `C:\instrument\var\autosave\galil_08`
-- restart the galil ioc
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["IMAT Tomography Stages"](https://isiscomputinggroup.github.io/ibex_developers_manual/specific_iocs/motors/galil/IMAT-tomography-stages)** in the new manual.

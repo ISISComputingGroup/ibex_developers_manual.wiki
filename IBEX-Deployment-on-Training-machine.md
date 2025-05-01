@@ -1,15 +1,11 @@
-> [Wiki](Home) > [Deployment](Deployment) > - [How to deploy IBEX to training machine](IBEX-Deployment-on-Training-machine)
 
-Training machines have there own deployment script. It is similar but not the same as the usual instrument upgrade/deployment. It removes all previous traces of IBEX on the system and then installs it as if it was a clean machine. It also installs some training material and a training config.
-
-Steps:
-
-1. Make sure that the install script has been pulled it is in `...isis experiment controls public share\ibex_utils`
-1. Open a command line inside the `installation_and_upgrade` folder
-1. Run `training_update.bat`
-1. Follow the steps until the end
-
-On register step
-Copy contents of C:\Instrument\Apps\EPICS\ICP_Binaries\isisdae\x64\visa to C:\Instrument\Apps\EPICS\ICP_Binaries\isisdae\x64\Release
-
-
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["Deploy to a training machine"](https://isiscomputinggroup.github.io/ibex_developers_manual/deployment/deploy/IBEX-Deployment-on-Training-machine)** in the new manual.

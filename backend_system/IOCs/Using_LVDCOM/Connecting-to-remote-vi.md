@@ -1,19 +1,11 @@
-> [Wiki](Home) > [The Backend System](The-Backend-System) > [IOCs](IOCs) > [Using LVDCOM](Using-LVDCOM) > Connecting to remote VI
 
-# Connecting an IOC to a VI on a different PC
-
-To connect to a lvDCOM IOC to a VI on a different PC is very straightforward.
-
-Edit the st.cmd of the IOC to change the lvDCOMConfigure line from something like this:
-
-```
-lvDCOMConfigure("ex1", "example", "$(TOP)/lvDCOMApp/src/examples/example_lvinput.xml", "", 6)
-```
-
-To something like this:
-
-```
-lvDCOMConfigure("ex1", "example", "$(TOP)/lvDCOMApp/src/examples/example_lvinput.xml", "ndxtestmjc", 6, "", "account_name", "password")
-```
-
-Of course, the account_name and password should be changed to match your system.
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["LvDCOM IOCs (LabVIEW wrapper IOCs)"](https://isiscomputinggroup.github.io/ibex_developers_manual/iocs/creation/Creating-IOC-wrapper-VI)** in the new manual.

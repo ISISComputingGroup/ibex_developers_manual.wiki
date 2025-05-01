@@ -1,11 +1,11 @@
-# Lakeshore 372
 
-The lakeshore 372 is a temperature controller used to control the temperature on dilution fridges - mostly triton fridges. At ISIS, these are only in use on the muon beamlines, as they operate the fridges with a "weak thermal link" which means that the sample would otherwise take a long time to warm up again. The lakeshore 372 provides a small heater which sits on the sample, and all of the temperature control is done via this heater.
-
-### Connection details
-
-The lakeshore 372 is an ethernet device. By default it communicates on port 7777. All messages are terminated with `\r\n`. To connect to the device make sure it is in DHCP mode.
-
-### PID settings
-
-The lakeshore 372 only accepts integers for the I (integral) & D (derivative) PID parameters. Floating-point numbers are only acceptable for the P (Proportional) parameter.
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["Lakeshore 372"](https://isiscomputinggroup.github.io/ibex_developers_manual/specific_iocs/temp_controllers/Lakeshore372)** in the new manual.

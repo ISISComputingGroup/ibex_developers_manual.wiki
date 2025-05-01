@@ -1,18 +1,11 @@
-> [Wiki](Home) > [The Backend System](The-Backend-System) > [Specific Device IOC](Specific-Device-IOC) > [Multimeters](Multimeters) > [Keithley 6517B](Keithley-6517B)
 
-## About
-
-The Keithley 6517B is an electrometer, it's location is here to be easily found next to the family of Keithley devices.
-
-## Troubleshooting
-
-- Keithley 6517B uses \\r\\n as termination characters.
-- Default BAUD rate in IOC is currently 9600. BAUD rate can be adjusted on the device and so it should be adjusted accordingly.
-
-### IOC functionality
-
-The IOC is currently covering functionality from VI which can be viewed here: https://github.com/ISISComputingGroup/IBEX/issues/6030
-
-### Manual
-
-A copy of manual can be found in support module for the Keithley's IOC or in \\isis\shares\ISIS_Experiment_Controls\Manuals\Keithley_6517B
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["Keithley 6517B"](https://isiscomputinggroup.github.io/ibex_developers_manual/specific_iocs/multimeters/Keithley-6517B)** in the new manual.

@@ -1,14 +1,11 @@
-These are created in /isis/git on control-svcs.isis.cclrc.ac.uk see [here](https://control-svcs.isis.cclrc.ac.uk/git/)
 
-When creating a new repository make sure you add   
-
-    [http]
-        receivepack = true
-
-to the config file of the repository or pushes will not work
-
-Cloning is via something like
- 
-    git clone http://control-svcs.isis.cclrc.ac.uk/gitroot/instconfigs/common.git
-
-
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["New local git repository"](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/git_and_github/New-Local-Git-Repository)** in the new manual.

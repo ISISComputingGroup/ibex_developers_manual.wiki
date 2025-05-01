@@ -1,6 +1,11 @@
-> [Wiki](Home) > [The Backend System](The-Backend-System) > [Creating and Basics of IOCs](IOCs) > [IOC Startup](IOC-Startup)
 
-In the vast majority of cases an IOC should start up and not set values on the device. Values should only be set when the set point PV is processed. Exceptions to this are:
-
-- Format: if multiple formats can be specified the format returned can be set on startup
-    - This may alternatively be done in a mismatch handler
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["IOC Startup"](https://isiscomputinggroup.github.io/ibex_developers_manual/iocs/conventions/IOC-Startup)** in the new manual.

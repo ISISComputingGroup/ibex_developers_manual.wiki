@@ -1,12 +1,11 @@
-# AnywhereUSB
 
-These are used to connect USB devices to NDX computers - they translate USB to TCP/IP.
-
-# AnywhereUSB configuration tool
-
-- In `\\isis\inst$\Kits$\CompGroup\Utilities\Anywhere USB`.
-- In the configuration tool, it will auto-detect AnywhereUSBs on the same subnet, you will need to "connect" to the right device in the configuration tool.
-- Once connected, the USB device should appear on the NDX as if it was connected locally.
-
-
-
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["AnywhereUSB"](https://isiscomputinggroup.github.io/ibex_developers_manual/specific_iocs/other/AnywhereUSB)** in the new manual.

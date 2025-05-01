@@ -1,6 +1,11 @@
-To find DLL dependencies of an IOC do the following:
-* Open EPICS terminal (`cmd` with `config_env.bat` run)
-* cd to iocBoot area of IOC (where its st.cmd is)
-* type `depends` - this will set PATHS for this IOC and launch a GUI window
-* Now use File -> open and browse to the IOC exe file in the bin directory a couple of levels above
-* Now wait...
+
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["DLL Dependency Walker"](https://isiscomputinggroup.github.io/ibex_developers_manual/iocs/troubleshooting/Dependency-Walker)** in the new manual.

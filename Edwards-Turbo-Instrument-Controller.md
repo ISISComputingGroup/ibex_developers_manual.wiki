@@ -1,6 +1,11 @@
-> [Wiki](Home) > [The Backend System](The-Backend-System) > [Specific Device IOC](Specific-Device-IOC) > [Gas and liquid handling systems](Gas-And-Liquid-Handling-Systems) > [Edwards TIC](Edwards-Turbo-Instrument-Controller)
-# Device notes
 
-The Edwards turbo instrument controller (TIC) is a relatively straightforward turbo pump controller. In addition to the turbo pump controls, it also has three measurement gauges which can be read back into the OPI. Each gauge can be disabled via macros to prevent disconnected errors appearing.
-
-This driver was given to us by the Daresbury lab. This was added to the IBEX codebase with a few changes to adhere to IBEX coding standards.
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["Edwards TIC"](https://isiscomputinggroup.github.io/ibex_developers_manual/specific_iocs/gas_liquid_handling/Edwards-Turbo-Instrument-Controller)** in the new manual.

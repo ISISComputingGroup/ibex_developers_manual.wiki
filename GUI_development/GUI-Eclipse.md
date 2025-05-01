@@ -1,17 +1,11 @@
-> [Wiki](Home) > [The GUI](The-GUI) > [Eclipse](GUI-Eclipse)
 
-* [Common Eclipse Tasks](Common-Eclipse-Tasks)
-
-* [Common Eclipse Issues](Common-Eclipse-Issues)
-
-* [Creating the IBEX Developer Version of Eclipse](Creating-the-IBEX-Developer-Version-of-Eclipse)
-
-* [Eclipse RCP](Eclipse-RCP)
-
-* [Logging](Eclipse-logging)
-
-* [Preferences](Eclipse-preferences)
-
-* [Checkstyle setup](Checkstyle-setup)
-
-* [Dictionary setup](Dictionary-setup)
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["Eclipse"](https://isiscomputinggroup.github.io/ibex_developers_manual/client/GUI-Eclipse)** in the new manual.

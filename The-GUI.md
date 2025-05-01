@@ -1,10 +1,11 @@
-> [Wiki](Home) > [The GUI](The-GUI)
 
-- [Getting Started](GUI-Getting-Started): How to get started with GUI development. Includes setting up your development environment and the development workflow.
-- [Coding](GUI-Coding): Coding workflows and conventions for GUI development.
-- [Testing](GUI-Testing): Testing setup for GUI development.
-- [Eclipse](GUI-Eclipse): Working with the Eclipse IDE.
-- [Control System Studio (CS-Studio)](GUI-CSS): Notes on Control System Studio.
-- [GUI Chats](Code-Chats-and-Lightning-Talks): Notes of GUI chats (now called "Code Chats") that have taken place.
-- [Other](GUI-Other): Notes on all other elements related to the GUI.
-- [Local files and Startup](Local-files-and-start-up): Notes on processes happening at the start up and user directory files
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["IBEX GUI (Eclipse)"](https://isiscomputinggroup.github.io/ibex_developers_manual/Client)** in the new manual.

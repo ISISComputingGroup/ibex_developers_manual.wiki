@@ -1,5 +1,11 @@
-> [Wiki](Home) > [The Backend System](The-Backend-System) > [Specific Device IOC](Specific-Device-IOC) > [Other](Other)
 
-# Device notes
-
-The only the shutter of the Ocean Optics DH-2000 light source is controlled by IBEX, not the operation of the light source itself. The shutter is controlled by TTL pulses, which are supplied by an arduino board. The EPICS IOC communicates with this arduino to open/close the shutter, and to get the status of the interlock.
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["Ocean Optics DH-2000"](https://isiscomputinggroup.github.io/ibex_developers_manual/specific_iocs/other/Ocean-Optics-DH-2000-Shutter-control)** in the new manual.

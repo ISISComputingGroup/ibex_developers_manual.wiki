@@ -1,11 +1,11 @@
-> [Wiki](Home) > [The Backend System](The-Backend-System) > [Specific Device IOC](Specific-Device-IOC) > [Signal Generators](Signal-Generators) > Tektronix AFG3XXX](Tektronix-AFG3XXX)
 
-The Tektronix AFG3XXX is a signal generator.
-
-It has an OPI for very basic controls, such as a trigger button and readbacks/setters for frequency, voltage and voltage offset. The underlying IOC provides many other commands however an arbitrary function generator is a very complex device to control remotely and therefore not all SCPI commands have been ported through to EPICS.  
-
-The trigger PV is a `bo` type but calls `*TRG` on the device which generates a trigger event.
-
-It is an ethernet device (ignore bits of log which mention GPIB - we are talking to it via ethernet). They respond to ping when on the network, and are usually set to use DHCP. The IP address can be found from front panel of the device.
-
-If plugged into network after being turned on, the physical device & ioc might need a power cycle in order to talk properly from IBEX.
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["Tektronix AFG3XXX"](https://isiscomputinggroup.github.io/ibex_developers_manual/specific_iocs/signal_generators/Tektronix-AFG3XXX)** in the new manual.

@@ -1,16 +1,11 @@
-> [Wiki](Home) > [The Backend System](The-Backend-System) > [Nicos](Nicos)
 
-NICOS is a Python based control system developed at FRM-II. The general software documentation can be found [here](http://cdn.frm2.tum.de/fileadmin/stuff/services/ITServices/nicos-master/dirhtml/). Although NICOS is a fully fledged control system ISIS are currently only using it as a script server.
-
-- [Getting Started](Installing-Nicos-on-Windows): How to install Nicos on Windows.
-- [Running Nicos](Running-Nicos-(Script-Server)): How to run Nicos.
-- [Instrument Configuration](Configuring-a-New-Nicos-Instrument): How to set up and configure a new Nicos instrument.
-- [Script server design](Script-server-design): The original design document for what a script server at ISIS would be required to do.
-- [Initial evaluation](Nicos-evaluation): An evaluation of Nicos and its suitability for integration into the IBEX project.
-
-# Developer notes
-
-- [Testing Nicos](testing-nicos)
-- [Nicos commands](NICOS-commands)
-- [Developing nicos-core](Developing-NICOS)
-- [Nicos notes](NICOS-notes): Issues and developer items around NICOS including the git window it uses
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["NICOS"](https://isiscomputinggroup.github.io/ibex_developers_manual/system_components/Nicos)** in the new manual.

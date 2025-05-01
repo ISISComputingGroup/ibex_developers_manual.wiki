@@ -1,5 +1,11 @@
-We have a Jenkins pipeline for tests that check if our wikis are grammatically correct, that they reference valid links, and so on. It checks the developer's Wiki, the IBEX User's manual and the IBEX Wiki. 
 
-## Wiki Checks Repository
-Further detail, including on how to run the Wiki Checker locally can be found in the read me of the repository. 
-https://github.com/ISISComputingGroup/ibex_wiki_checker
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["Wiki Checker"](https://isiscomputinggroup.github.io/ibex_developers_manual/tools/Wiki-Checks)** in the new manual.

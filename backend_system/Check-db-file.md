@@ -1,12 +1,11 @@
-> [Wiki](Home) > [The Backend System](The-Backend-System) > [Useful tools](Useful-tools) > Check db file script
 
-The check_db_file script checks that a db file conforms to the ISIS format. Usage:
-
-```
-python.exe check_db_file.py -f test_file.db
-
-optional arguments:
-    -d --directory = specify a directory to check ALL the db files in
-    -r --recursive = check all db files below the specified directory
-    -v --verbose = shows more detailed information
-```
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["Check db file script"](https://isiscomputinggroup.github.io/ibex_developers_manual/tools/Check-db-file)** in the new manual.

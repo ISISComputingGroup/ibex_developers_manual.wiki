@@ -1,18 +1,11 @@
-This is following a bit on from https://devblogs.microsoft.com/oldnewthing/20160302-00/?p=93103
-```
-Faulting application name: JULABO-IOC-01.exe, version: 0.0.0.0, time stamp: 0x65a785c3 Faulting module name: asyn.dll, version: 0.0.0.0, time stamp: 0x65a75e35 Exception code: 0xc0000005 Fault offset: 0x00000000000066c0 Faulting process ID: 0x1b0c0 Faulting application start time: 0x01dac65ace0ce665 Faulting application path: C:\Instrument\Apps\EPICS\ioc\master\JULABO\bin\windows-x64\JULABO-IOC-01.exe Faulting module path: C:\INSTRU~1\Apps\EPICS\support\asyn\master\bin\windows-x64\asyn.dll Report ID: 772b96c7-21cc-4753-9db9-cea1b0655858 Faulting package full name: Faulting package-relative application ID:
-```
-so we want to find out what is at offset `0x66c0` in `asyn.dll`
 
-* vnc onto instrument
-* create cmd window and cd to iocBoot for ioc
-* run `dllpath.bat`
-* now run `C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\windbg.exe`
-* file -> open executable and browse to ioc exe in bin
-* look at debug ->modules window and note load address of DLL of interest e.g. `00007ffeb6da0000`
-* if offset was `0x66c0` then type `u 0x00007ffeb6da0000 + 0x66c0 L1` and you'll get something like
-```
-0:000> u 0x00007ffeb6da0000 + 0x66c0 l1
-asyn!findDpCommon [C:\Instrument\Apps\EPICS\support\asyn\master\asyn\asynDriver\asynManager.c @ 2620] [inlined in asyn!getTraceMask [C:\Instrument\Apps\EPICS\support\asyn\master\asyn\asynDriver\asynManager.c @ 2620]]:
-00007ffe`b6da66c0 488b41e0        mov     rax,qword ptr [rcx-20h]
-```
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["IOC Crash - find function from offset"](https://isiscomputinggroup.github.io/ibex_developers_manual/iocs/troubleshooting/IOC-crash-or-unexpected-termination-‐-Find-function-from-windows-module-offset)** in the new manual.

@@ -1,8 +1,11 @@
-> [Wiki](Home) > [The Backend System](The-Backend-System) > [Specific Device IOC](Specific-Device-IOC) > [Temperature Controllers](Temperature-Controllers) > [Ral Furnaces](Ral-furnaces)
 
-
-### Ral Furnace 3
-
-Ral furnace 3 is a composite device, part of which is a Turbotronik NT 10 talking to a eurotherm, the other part is a Pfeiffer vacuum gauge
-That vacuum gauge is a TPG26X_01 referred to on both GEM (furnace pressure component) and POLARIS (eurotherms with barotrons component).
-
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["RAL Furnaces"](https://isiscomputinggroup.github.io/ibex_developers_manual/specific_iocs/temp_controllers/Ral-furnaces)** in the new manual.

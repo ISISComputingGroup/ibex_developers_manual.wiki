@@ -1,9 +1,11 @@
-> [Wiki](Home) > [The GUI](The-GUI) > [Eclipse](GUI-Eclipse) > [Dictionary setup](Dictionary-setup)
 
-Spelling error highlights fix
-
-1. In Eclipse open `Window > Preferences > General > Editors > Text Editors > Spelling`
-1. Change the "User defined dictionary" to `<ISIS Experiment Controls Shares>/code_dictionary.txt`
-
-
-
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["Dictionary setup"](https://isiscomputinggroup.github.io/ibex_developers_manual/client/eclipse/Dictionary-setup)** in the new manual.

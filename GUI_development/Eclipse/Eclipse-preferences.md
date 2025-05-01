@@ -1,17 +1,11 @@
-> [Wiki](Home) > [The GUI](The-GUI) > [Eclipse](GUI-Eclipse) > Eclipse preferences
 
-There are two sorts of settings. 
-
-`System.getProperty("x")` will read a setting supplied on the command line as `-Dx=value`. To set in Eclipse go to "Run/Run Configurations..." and add to the "VM arguments" on the Arguments tab
-
-The second sort are Eclipse preferences. On the plugin's extensions tab under "org.eclipse.core.runtime.products/???? (product)" there should be a preferenceCustomization proper whose value is the name of the preferences file. In that file set a property like:
-
-```
-org.csstudio.isis.product/prefix = NDW1298:sjb99183:
-```
-
-To access it from org.csstudio.isis.product:
-
-```
-prefix = DefaultScope.INSTANCE.getNode(Activator.PLUGIN_ID).get("prefix", "no found");
-```
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["Eclipse preferences"](https://isiscomputinggroup.github.io/ibex_developers_manual/client/eclipse/Eclipse-preferences)** in the new manual.

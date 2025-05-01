@@ -1,15 +1,11 @@
-> [Wiki](Home) > [The Backend System](The-Backend-System) > [Specific Device IOC](Specific-Device-IOC) > [Sample Changers](Sample-Changers)
 
-# Generic Sample Changers Support Module
-
-See [Sample Changers Support Module](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/Sample-Changer-Support-Module)
-
-# Rotating Sample Changer
-
-There a couple of specific ISIS built rotating sample changers that are mostly used on GEM, POLARIS and HRPD. The version on HRPD has slightly different firmware but basically the same hardware. The hardware consists of a carousel that can hold 20 samples. When a new sample if requested the carousel rotates to the specified position and a sample arm will push the sample down into the beam.
-
-## Dropped samples
-
-Occasionally a sample can fall down below the beam, called a 'dropped' sample. If the device drops a sample it will tell you that it has done so as it moves on to the next sample. There is a retrieve command to collect the sample again, IBEX will attempt to retrieve the sample (as well as perform some other error checking) using the following state machine:
-
-![state machine](https://raw.githubusercontent.com/ISISComputingGroup/ibex_developers_manual/master/images/Rotating_sample_changer.png)
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["Sample Changers"](https://isiscomputinggroup.github.io/ibex_developers_manual/specific_iocs/Sample-Changers)** in the new manual.

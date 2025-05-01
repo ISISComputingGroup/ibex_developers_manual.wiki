@@ -1,25 +1,11 @@
-> [Wiki](Home) > [Deployment](Deployment)
 
-- [Deployment Strategy](Deployment-strategy)
-- [Creating a Release](Creating-a-release)
-- [How to deploy IBEX and EPICS on an instrument control PC](Deployment-on-an-Instrument-Control-PC)
-- [Deploy script workflow](Deploy-script-workflow)
-- [How to deploy IBEX to training machine](IBEX-Deployment-on-Training-machine)
-- [How to release a single IOC to an instrument](Release-Single-IOC)
-- [How to migrate an instrument from SECI to IBEX](Migrate-an-Instrument-Control-PC)
-- [How to add the instrument to the list of available instruments](Making-an-Instrument-Available-from-the-GUI)
-- [Upgrade Java](Upgrade-java)
-- [Manual System Tests](Manual-system-tests)
-- [Manual System Tests Results](Manual-System-Tests-Results)
-- [Installing and upgrading MySQL](Installing-and-Upgrading-MySQL)
-- [Disaster Recovery Testing](Disaster-Recovery-Testing)
-- [Virtual System Creation](Virtual-System-Creation)
-- [Autostart IBEX on Computer Restart](Autostart-IBEX-on-Computer-Restart)
-- [Quick Deploy](Quick-Deploy) (e.g. for Demo and R78)
-- [Upgrade ISISICP](Upgrade-ISISICP)
-- [Modifying Plugins on a Deployed Client](Modifying-Plugins-on-a-Deployed-Client)
-- [Mount or create IBEX VHDs](Mount-or-create-IBEX-VHDs)
-- [NPort Install](NPort-install)
-- [Instrument definition (like mapped drives) "Instrument Machine standards.doc"](http://www.facilities.rl.ac.uk/isis/computing/instruments/Instrument%20Documents/Forms/AllItems.aspx)
-- [Updating Instrument Machines](Updating-Instrument-Machines)
-- [Reviewing Deployment Tickets](Reviewing-Deploy-Tickets)
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["Releases & Deployment"](https://isiscomputinggroup.github.io/ibex_developers_manual/Deployment)** in the new manual.

@@ -1,5 +1,11 @@
-Records can be added to the db files by running:
 
-`python C:\Instrument\Apps\EPICS\ISIS\DbChecker\master\add_sim_records.py <db file> -o <new_file>`
-
-this will produce sim_<file> which includes sim records for various values as well as a disable record for the comms on all values. To not add the disable record specify the `-nd` flag and to specify an external PV to turn on/off record sim use the `-s` flag.
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["Add sim records script"](https://isiscomputinggroup.github.io/ibex_developers_manual/iocs/testing/Add-sim-records-script)** in the new manual.

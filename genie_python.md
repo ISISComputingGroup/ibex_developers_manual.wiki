@@ -1,15 +1,11 @@
-> [Wiki](Home) > [genie_python](genie_python)
 
-- [Building and installing the uktena python distribution](Building-and-installing-uktena)
-- [linter information](genie_python-linter)
-
-### General Python Information
-- [Python Conventions](Python-conventions)
-- [Python Dependencies](Python-dependencies)
-- [Python Circular Dependencies Resolution](Python-Circular-Dependencies-Resolution)
-- [Graylog in genie_python](Graylog)
-
-### User documentation
-
-- [Scripting in the user manual](https://github.com/ISISComputingGroup/ibex_user_manual/wiki/Scripting)
-- [genie_python reference](http://shadow.nd.rl.ac.uk/genie_python/sphinx/genie_python.html)
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["Genie Python"](https://isiscomputinggroup.github.io/ibex_developers_manual/scripting/Genie-Python)** in the new manual.

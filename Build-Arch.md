@@ -1,13 +1,11 @@
-> [Wiki](Home) > [Project tools](Project-tools) > [Build Arch](Build-Arch)
 
-Build a directory under a given architecture instead of the default. This will switch the architecture temporarily to a given state for building. You can build multiple architectures within the same tree of EPICS (it will be built into `bin/<architecture>`). Run:
-
-``` 
-    build_arch <architecture>
-```
-
-e.g. build_arch windows-x64-static
-
-Architectures allowed are given my the files in `EPICS/base/master/configure/os/CONFIG.<architecture>.Common`
-
-NB You must build `EPICS/base` in the given architecture first.
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["Build Arch"](https://isiscomputinggroup.github.io/ibex_developers_manual/iocs/compiling/Build-Arch)** in the new manual.

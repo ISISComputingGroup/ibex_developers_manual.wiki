@@ -1,4 +1,11 @@
-> [Wiki](Home) > [The Backend System](The-Backend-System) > [Specific Device IOC](Specific-Device-IOC) > [Cryogenics](Cryogenics) > [Cryogenics_Ltd Helium Level Gauge](Cryogenics-Ltd-Helium-Level-Gauge)
 
-Helium level Gauge, which attaches to a single helium level probe on circuit A and reads out the level. Has configurable alarm limits for the levels.
-
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["Helium Level Gauge (Cryogenics Ltd)"](https://isiscomputinggroup.github.io/ibex_developers_manual/specific_iocs/cryogenics/Cryogenics-Ltd-Helium-Level-Gauge)** in the new manual.

@@ -1,27 +1,11 @@
-> [Wiki](Home) > [The Backend System](The-Backend-System) > [Useful tools](Useful-tools) > Moxa Utils
 
-The `moxautil` command will allow you to control a moxa box in a limited way. Type:
-```
-moxautil.exe --help
-```
-for full details. Examples are:
-``` 
-moxautil.exe --ip=130.246.49.42 --resetserver --password=themoxapassword
-```
-to reboot the server or 
-```
-moxautil.exe --ip=130.246.49.42 --alive
-```
-To check an IP is alive and really a moxa. 
-
-## Interrogate Specific ports 
-
-The command also supports interrogating individual ports:
-```
-moxautil.exe --ip=130.246.49.42 --port=1 --resetport --password=themoxapassword
-```
-and
-```
-moxautil.exe --ip=130.246.49.42 --port=1 --status --password=themoxapassword
-```
-Unfortunately these do not work unless the the COM port in "TCP server" mode. We normally run in "real com" and may also run in "RFC2217".
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["`moxautil` command"](https://isiscomputinggroup.github.io/ibex_developers_manual/tools/moxa_tools/MOXAUTIL-command)** in the new manual.

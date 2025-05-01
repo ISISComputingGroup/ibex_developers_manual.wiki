@@ -1,17 +1,11 @@
-# Galil behaviour:
 
-1. Set high limit (HLM) to 100
-2. Begin move to 100
-3. Whilst moving, set HLM to 50
-4. When motor reaches 50, motor will begin to decelerate to a stop (some overshoot)
-5. If motor has already reached 50, motor will begin to decelerate to a stop (some overshoot)
-
-This is consistent with the Galil docs for the "BL" and "FL" commands
-
-
-# Simulated behaviour:
-
-1. Set high limit (HLM) to 100
-2. Begin move to 100
-3. Whilst moving, set HLM to 50
-4. Motor will continue past the limit, to the commanded position of 100
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["Differences between real Galil & Simulated motor"](https://isiscomputinggroup.github.io/ibex_developers_manual/specific_iocs/motors/galil/Differences-between-real-Galil-and-simulated-motor)** in the new manual.

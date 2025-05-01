@@ -1,21 +1,11 @@
-| Chair | Timekeeper | Note Taker |
-|-------|------------|------------|
-| CMS   | ES         | IG         |
 
-Present:
-- In person: IG GR TW JD
-- Online: JH LJ KB ES CMS SC DK FA 
-
-# Previous sprint
-- Points added to project board (KB)
-- Calendar now shows first line support.
-- Christmas meal was excellent.
-
-# Current Sprint (short)
-
-## PAT Testing
-- Could cause issues with release, so need to try to synchronise activities.
-
-# Mad/Glad/Sad
-- LJ Glad - Glad for a good Christmas break.
-- KB Glad - People managed to extend their Christmas break somewhat.
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["Retrospective Notes"](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/Retrospective-Notes)** in the new manual.

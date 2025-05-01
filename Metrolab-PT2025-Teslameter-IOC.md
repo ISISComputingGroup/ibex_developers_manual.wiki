@@ -1,6 +1,11 @@
-> [Wiki](Home) > [The Backend System](The-Backend-System) > [Specific Device IOC](Specific-Device-IOC) > [Metrolab PT2025 Teslameter](Metrolab-PT2025-Teslameter-IOC)
 
-
-Magnetometer for Metrolab PT2025 Teslameter.
-
-There are lots of setting that can be made from the front panel. The IOC assumes it is in the mode where the current reading is continuously written to the port.
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["Metrolab PT2025 Teslameter"](https://isiscomputinggroup.github.io/ibex_developers_manual/specific_iocs/fluxgates_magnetometers/Metrolab-PT2025-Teslameter-IOC)** in the new manual.

@@ -1,7 +1,11 @@
-> [Wiki](Home) > [The GUI](The-GUI) > [Eclipse](GUI-Eclipse) > Eclipse RCP
 
-We have two books which should serve as a reasonable introduction to the Eclipse RCP platform: 'Eclipse Rich Client Platform' by McAffer, Lemieux and Aniszczyk, and 'Eclipse 4 Application Development' by Vogel. Most of the contents of the latter book can be found on the Vogella website along with a large number of additional Eclipse RCP and JFace tutorials.
-
-### E4 and compatibility views (e.g. `org.eclipse.ui.console`)
-
-Although we run an E4 product, we are able to load E3-style plugins via the eclipse compatibility layer. However, [any UI element referred to via the compatibility layer must be defined as a shared element in the client E4XMI, not defined in a snippet](https://www.eclipse.org/forums/index.php/t/358552/) as this does not work correctly with certain UI actions - for example, resetting layouts.
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["Eclipse RCP"](https://isiscomputinggroup.github.io/ibex_developers_manual/client/eclipse/Eclipse-RCP)** in the new manual.

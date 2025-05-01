@@ -1,11 +1,11 @@
-The Keithley 2400 is a multimeter, there are various Keithleys with different models numbers which do different tasks.
 
-## Troubleshooting
-
-### Termination character
-
-If a new Keithley won't talk to you then maybe you have one with a different terminating character. There is a configuration macro for setting it set both `IEOS` and `OEOS` options are `\\r` or `\\r\\n` (the extra slash is because of macro substitutions).
-
-### Voltage, current and resistance aren't reading
-
-The Keithleys output mode needs to be set to on. This can be done by setting Source On, on the Source mode OPI tab or doing `caput %MYPVPREFIX%KHL2400_0X:OUTPUT:MODE:SP ON`.
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["Keithley 2400"](https://isiscomputinggroup.github.io/ibex_developers_manual/specific_iocs/multimeters/Keithley-2400)** in the new manual.

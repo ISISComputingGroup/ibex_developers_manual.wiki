@@ -1,17 +1,11 @@
-# Bluesky
 
-For information about scanning using bluesky, including information about:
-- The bluesky run engine, `RE`
-- Bluesky ophyd-async devices (for example `BlockR`, `BlockRw`, `BlockRwRbv`, `ReflParameter`, or `SimpleDae`)
-  * If you are looking at bluesky code which uses `async def` and `await`, and imports `ophyd_async`, you're probably looking at a device.
-- Bluesky plans, (for example `scan`, `adaptive_scan`)
-  * If you are looking at bluesky code with lots of `yield from` statements, you're probably looking at a plan.
-- Bluesky callbacks (for example `LivePlot`, `LiveFit`, `ISISCallbacks`, file-writing)
-
-**See [ibex_bluesky_core docs](https://isiscomputinggroup.github.io/ibex_bluesky_core).**
-
----
-
-For troubleshooting, see [ibex_bluesky_core troubleshooting guide](https://isiscomputinggroup.github.io/ibex_bluesky_core/dev/troubleshooting.html#). 
-
-Please add troubleshooting information to that guide (via a pull-request on `ibex_bluesky_core`) rather than this page.
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["Bluesky"](https://isiscomputinggroup.github.io/ibex_developers_manual/scripting/Bluesky-scanning)** in the new manual.

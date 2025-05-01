@@ -1,13 +1,11 @@
-> [Wiki](Home) > [The Backend System](The-Backend-System) > [Specific Device IOC](Specific-Device-IOC) > [Miscellaneous motion control](Miscellaneous-Motion-Control) > [Reflectometry IOC](Reflectometry-IOC) > [SURF](Reflectomtery-IOC-SURF)
 
-Specific information about SURF.
-
-### Blocks
-
-Unlike some reflectometers there is only a single sample height and it is defined by the block:
-
-- `Height`: Distance between the beam and the centre of rotation; usually set to 0. This parameter moves the height stage tracking the beam.
-
-### Slit 3/Beam blocker
-
-There is no [beam blocker](Reflectometry-Beam-Blocker) setup on SURF.
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["Reflectometry IOC - SURF"](https://isiscomputinggroup.github.io/ibex_developers_manual/specific_iocs/reflectometry/beamlines/Reflectomtery-IOC-SURF)** in the new manual.

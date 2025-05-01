@@ -1,23 +1,11 @@
-> [Wiki](Home) > [The GUI](The-GUI) > [Coding](GUI-Coding)
 
-* [Coding Conventions](GUI-Coding-Conventions)
-
-* [Data-Binding](An-Introduction-to-Databinding)
-
-* [Adding Plug-ins and Features to the Build](Adding-a-Plugin-or-Feature-to-Maven-Build)
-
-* [Connecting a View to a PV](Connecting-a-View-to-a-PV)
-
-* [Static Analysis](Static-analysis)
-
-* [Class Diagrams for Observables, Observers, Writables and Writers](Refactoring-for-Observables-and-Writers)
-
-* [Instrument Switching](Instrument-switching)
-
-* [PV Switching](PV-Switching)
-
-* [OPI Creation](OPI-Creation)
-
-* [Converting OPIs from old to new style: tips and gotchas](Converting-OPI-to-New-Style-Tips-and-Gotchas)
-
-* [Adding a Perspective](Adding-a-Button-to-the-Perspective-Switcher)
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["Coding"](https://isiscomputinggroup.github.io/ibex_developers_manual/client/GUI-Coding)** in the new manual.

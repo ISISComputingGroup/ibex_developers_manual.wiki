@@ -1,9 +1,11 @@
-The Oerlikon Centre-One pressure gauge is used to monitor pressure for NIMROD.
 
-COM settings are a single port, 9600,8,None,1, Line Feed as termination character, No flow control.
-
-Pressures are read by sending "PR1<CR><LF>", waiting 100ms, then sending "05" in Hex and reading back the response in the format %d,%f into a status and Gauge value respectively. The gauge value is then displayed and plotted on a graph.
-
-Units can be either mbar (Default), Torr, Pascal or Micron. These are read using by sending "UNI<CR><LF>", waiting 100ms, then sending "05" in Hex and reading back the response which will contain 0 for mbar, 1 for Torr, 2 for Pascal and 3 for Micron.
-
-Units can also be set. To do this the IOC sends "UNI,{0|1|2|3}<CR><LF>", (with the numbers corresponding to mbar, Torr, Pascal and Micron as above), waiting 100ms, then sending "05" in Hex and reading back the response which will contain 0 for mbar, 1 for Torr, 2 for Pascal and 3 for Micron.
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["OERCONE"](https://isiscomputinggroup.github.io/ibex_developers_manual/specific_iocs/pressure_monitors/OERCONE)** in the new manual.

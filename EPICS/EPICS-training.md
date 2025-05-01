@@ -1,5 +1,11 @@
-> [Wiki](Home) > [The Backend System](The-Backend-System) > [EPICs](EPICs) > EPICS training
 
-* A bit old but still a good overview http://www.aps.anl.gov/epics/docs/GSWE.php
-
-* More recent http://www.aps.anl.gov/epics/docs/training.php in particular http://www.aps.anl.gov/epics/docs/USPAS2014.php
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["Links and Resources"](https://isiscomputinggroup.github.io/ibex_developers_manual/overview/Links-and-Resources)** in the new manual.

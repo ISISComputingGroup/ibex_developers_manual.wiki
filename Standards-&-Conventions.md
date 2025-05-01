@@ -1,22 +1,7 @@
-> [Wiki](Home) > [Project tools](Project-tools) > Standards & Conventions
 
-Currently Defined Conventions and Standards
-===========================================
-* [PV Naming](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/PV-Naming)
-* [PV Units](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/PV-Units-&-Standards)
-* [Python Coding Standards](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/Python-conventions)
-* [GUI Coding Standards](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/GUI-Coding-Conventions)
-* [Synoptic Icons](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/Synoptic-Icons)
-* [IOC Naming](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/IOC-Naming)
-* [IOC Macro Names](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/Macro-Naming)
-* [OPI Design](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/OPI-Creation)
-
-Conventions that are loosely defined
-====================================
-* Where *.db and *.proto files live
-
-Conventions that we need to define
-==================================
-* OPI names
-* OPI folders (when to group OPIs into a folder)
-* Emulator names
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.

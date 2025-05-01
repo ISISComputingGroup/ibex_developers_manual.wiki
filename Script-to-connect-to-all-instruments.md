@@ -1,11 +1,11 @@
-> [Wiki](Home) > [Project tools](Project-tools) > [Script to connect to all instrument](Script-to-connect-to-all-instruments)
 
-This is in the private repository on the shares. To use it clone as normal but use the path to the repo instead.
-
-This is a script for general use change it as needed. Currently the following functions are implemented by putting the right functions in the main of the script.
-
-Implement functions:
-
-- can be used to get versions of all instruments
-- can be used to list usage of genie functions
-- can be used to update files on drive
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["Script to connect to all instruments"](https://isiscomputinggroup.github.io/ibex_developers_manual/systems/inst_control/Script-to-connect-to-all-instruments)** in the new manual.

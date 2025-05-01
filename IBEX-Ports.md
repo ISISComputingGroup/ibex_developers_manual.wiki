@@ -1,25 +1,11 @@
-## ProcServ Ports
 
-These items have hard-coded ports for ProcServ:
-
-| Name | Port |
-|------|------|
-| Blockserver | 9006 |
-| Database server | 9009 |
-| JSON Bourne server | 9012 |
-
-Everything else (IOCs, Block Cache, archivers etc.) are assigned ports as part of the build process starting from 20000.
-
-## Other Ports
-
-| Name | Port |
-|------|------|
-| Instrument Archiver web port | 4812 |
-| Block Archiver web port | 4813 |
-| JSON Bourne web port | 60000 |
-| Blockserver web port | 8008 |
-| Script Server (ActiveMQ STOMP port) | 39991 |
-| JMS (ActiveMQ openwire port) | 39990 |
-
-
-
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["Startup and Shutdown"](https://isiscomputinggroup.github.io/ibex_developers_manual/system_components/Startup-and-Shutdown#ibex-hard-coded-ports)** in the new manual.

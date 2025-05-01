@@ -1,7 +1,11 @@
-# TOSCA sample positioner
 
-This is a very simple device controlled via a McLennan motor. There is no readback from the motor - the scientists use a web cam as a readback.
-
-The scientists only require a very basic level of control: coarse and fine relative moves, plus a "stop" button. The distances moved by "coarse" and "fine" relative moves do need to be configurable, however.
-
-The webcam is not always switched on so may not be accessible when testing the OPI.
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["TOSCA sample positioner"](https://isiscomputinggroup.github.io/ibex_developers_manual/specific_iocs/motor_extensions/Tosca-sample-positioner)** in the new manual.

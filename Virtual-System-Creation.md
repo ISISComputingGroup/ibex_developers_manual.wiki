@@ -1,9 +1,7 @@
-> [Wiki](Home) > [Deployment](Deployment) > [Virtual System Creation](Virtual-System-Creation)
 
-
-An instrument runs as a virtual machines which is created and deployed using a set of steps. This is based on the (plan to 
-deploy automatically on 30 instruments)[Plan-how-to-deploy-automatically-on-30-instruments]. This page and those linked from it describe how to create and deploy the system.
-
-[Create the VM to deploy](Create-the-VM-to-deploy)
-
-[Deploy the VM](Deploy-the-VM)
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.

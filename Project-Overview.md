@@ -1,12 +1,11 @@
-> [Wiki](Home) > [Project overview](Project-overview)
 
-- [ICP/IBEX Project Overview](https://github.com/ISISComputingGroup/IBEX/wiki): A short overview of the IBEX project, its vision and information on the main instruments it is supporting.
-- [Architectural Design](High-Level-Architectural-Design): Documents demonstrating the high-level architectural design of the project components.
-- [Proposed Design Documents](Design-Documents): Documents for proposed designs of project extensions.
-- [How to demonstrate IBEX](Demo-notes): Some notes on what to show someone when demonstrating IBEX for the first time
-- [Notes from Retrospectives](Retrospective-Notes): Notes from Sprint Retrospective meetings are recorded here.
-- [Decision Log](Decision-Log): A place to write down decisions made.
-- [Documentation](Project-Documentation): Documentation of the project and processes _(including why we have 3 wikis)_
-- [Data Protection](Data-Protection): Data Protection & GDPR as it applies to IBEX.
-- [Misc System Details](Misc-System-Details)
-
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["Project Overview"](https://isiscomputinggroup.github.io/ibex_developers_manual/Overview)** in the new manual.

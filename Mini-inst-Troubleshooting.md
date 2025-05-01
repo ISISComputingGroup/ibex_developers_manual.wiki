@@ -1,6 +1,11 @@
-Issues that arise when running a mini-inst.
 
-### IOC will not start and console is not available for IOC I have put in startup.txt
-
-If you want to start an IOC but it doesn't appear to have a console even though it is in `startup.txt`. It is likely that the `proc serve` has not been created to make the list of proc server running small. To fix this run `make iocstartups` in the base epics folder. If you can not restart IBEX then start the IOC manually.
-
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["Mini-inst troubleshooting"](https://isiscomputinggroup.github.io/ibex_developers_manual/system_components/startup/Mini-inst-Troubleshooting)** in the new manual.

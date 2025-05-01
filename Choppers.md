@@ -1,8 +1,11 @@
-> [Wiki](Home) > [The Backend System](The-Backend-System) > [Specific Device IOC](Specific-Device-IOC) > [Choppers](Choppers)
 
-* [SKF MB350g3 Fermi chopper](SKF-MB350g3-Chopper)
-* [SKF MB4150g5 Disk chopper](SKF-MB4150g5-Disk-Chopper-Controllers)
-* [FZJDDFCH FZJ Digital Drive Fermi Chopper](FZJ_DD_Fermi_chopper)
-* [FZJ Fermi Chopper](FZJ_Fermi_chopper)
-* [MK3 Chopper](MK3-Chopper)
-* [Astrium Chopper](Astrium-Chopper)
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["Choppers"](https://isiscomputinggroup.github.io/ibex_developers_manual/specific_iocs/Choppers)** in the new manual.

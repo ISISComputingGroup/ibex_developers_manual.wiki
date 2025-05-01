@@ -1,6 +1,11 @@
-### Once a deploy has been finished and the ticket requires a review the following tasks should be done to review the ticket:
 
-- Connect to the machines deployed to and check the current versions of the GUI and server. (In the gui select about, the GUI and Server version numbers should be listed).
-- Check that any hotfixes have appropriate tickets.
-- Ensure hotfixes are linked at https://github.com/ISISComputingGroup/IBEX/wiki#instrument-information--hotfixes, and versions are linked at http://beamlog.nd.rl.ac.uk/inst_summary.xml.
-- Ensure there is a ticket for demonstrating changes between the old version and the newly deployed version.
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["Reviewing deploy tickets"](https://isiscomputinggroup.github.io/ibex_developers_manual/deployment/deploy/Reviewing-Deploy-Tickets)** in the new manual.

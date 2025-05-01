@@ -1,6 +1,11 @@
-> [Wiki](Home) > [Processes](Processes) > [Modifying/setting up a device on an instrument](Modifying-Device-on-an-Instrument)
 
-When visiting an instrument to modify or setup a device we should:
-
-1. Consult the [specific IOC details page](Specific-Device-IOC) to see what connection setting are likely to be needed.
-1. Update the [specific IOC details page](Specific-Device-IOC)
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["Modifying devices on an instrument"](https://isiscomputinggroup.github.io/ibex_developers_manual/deployment/patch/Modifying-Device-on-an-Instrument)** in the new manual.

@@ -1,7 +1,11 @@
-# Vacuum Status
 
-Currently, we get a tank vacuum status from the PLC. This was not available in SECI. There are 4 different states, ATMOSPHERE, AT VACUUM, VAC DOWN, VENTING, but if we cannot get a state the PV goes into major alarm and has the string ERROR: STATUS UNKNOWN. This is displayed on the OPI in both the regular and advanced tab.
-
-# Front beamstop inhibit
-
-Done as part of motorExtensions. See https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/SANS2D-Front-Beam-Stop-inhibit-movement
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["SANS2D Vacuum PLC"](https://isiscomputinggroup.github.io/ibex_developers_manual/specific_iocs/plcs/SANS2D-vacuum-PLC)** in the new manual.

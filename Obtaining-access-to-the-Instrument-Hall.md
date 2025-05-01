@@ -1,6 +1,11 @@
-To obtain access to the instrument hall, you need to have an SI10 form filled out and sent to the correct person and completed the radiation training. You can then enter the hall with a temporary dosimeter and temporary access given from MCR which lasts until the end of the month.
 
-To gain permanent access to the hall, you need to have a named dosimeter. To obtain a named dosimeter, you need to fill out a named dosimeter form which you can request from R5.5 reception. Once you have a named dosimeter, you can then gain permanent access to the hall from MCR.
-
-**N.B.**
-Until you have obtained a named dosimeter, you will not be able to gain permanent access to the instrument hall.
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["Access to ISIS Instrument Halls"](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/admin/Obtaining-access-to-the-Instrument-Hall)** in the new manual.

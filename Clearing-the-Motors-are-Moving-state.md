@@ -1,1 +1,11 @@
-If a motor controller is disconnected during a move, then the moving flag is left in a moving state. This can cause scripts to fail to run. Each motor controller can supply the moving state information for the global `CS:MOT:MOVING` flag, so while you can caput to the specific record to reset this a server restart can be the quickest way to remedy this issue.
+
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["Clearing the "motors moving" state"](https://isiscomputinggroup.github.io/ibex_developers_manual/specific_iocs/motors/Clearing-the-Motors-are-Moving-state)** in the new manual.

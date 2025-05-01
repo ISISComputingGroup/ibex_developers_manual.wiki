@@ -1,6 +1,11 @@
-> [Wiki](Home) > [The Backend System](The-Backend-System) > [Specific Device IOC](Specific-Device-IOC) > [Temperature Controllers](Temperature-Controllers) > [Lakeshore 350](Lakeshore350)
 
-# Lakeshore 350 
-
-The Lakeshore 350 is a temperature controller which is very similar to the [Lakeshore 336](Lakeshore336) - the 336 IOC should cater for it. Currently the OPI supports 2 control loops however an expansion card can be used to allow another 2 control loops to be used with the IOC. 
-
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["Lakeshore 350"](https://isiscomputinggroup.github.io/ibex_developers_manual/specific_iocs/temp_controllers/Lakeshore350)** in the new manual.

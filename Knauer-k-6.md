@@ -1,28 +1,11 @@
-# Documentation
 
-Documentation is available for the pump at `\\ISIS\Shares\ISIS_Experiment_Controls\Manuals\Knauer K-6 Valve Drive`
-
-The Knauer Electric Valve Drives K-6 is designed for automatic control of the
-6-port/3-channel-injection valve, 6-port/2-channel-switching valve, 7-port/1-
-channel-switching valve by K-6 drive
-
-# Valve head
-
-The 7-port/1-channel-switching valve can be switched to 6 positions. Each switch
-command will result in a 60° turn, so that the 6th switch command returns to the
-first position.
-
-# Specifications
-
-|      RS-232C Specifications  |   |
-|---------------|------------------|
-|     Baud rate | 9600 Baud       |
-|     Stop bits | 1 bit            |
-|     Start bits | 1 bit            |
-|        Parity | None             |
-|   Data length | 8 bit            |
-|  Flow control | XON/XOFF |
-
-Notes:
- - Communication command is terminated with CR.
- - Communication return is terminated with CR. 
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["Knauer K-6"](https://isiscomputinggroup.github.io/ibex_developers_manual/specific_iocs/gas_liquid_handling/Knauer-k-6)** in the new manual.

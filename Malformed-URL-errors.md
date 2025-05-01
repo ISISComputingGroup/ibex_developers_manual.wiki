@@ -1,12 +1,11 @@
-#Malformed URL errors
 
-It is possible for the project files in the CS Studio application to become out of sync with what you have on disk. In this circumstance when attempting to load OPIs you will receive a malformed URL error message.
-
-To fix this you can complete the following steps:
-
-1. Delete the project files from the project using the Navigation view on the right of the screen. Be sure you do NOT check `'Delete project contents from disk'`.
-2. Right click in the Navigation view white space (same location the project files were deleted from) and select `Import...`.
-3. From the Import view select `Existing Projects into Workspace` and click Next.
-4. Browse to your resources directory and click Finish.
-
-The project files will now be correctly loaded and it is recommended you restart CS Studio at this point to update the GUI menus.
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["Malformed URL errors"](https://isiscomputinggroup.github.io/ibex_developers_manual/client/css_other/Malformed-URL-errors)** in the new manual.

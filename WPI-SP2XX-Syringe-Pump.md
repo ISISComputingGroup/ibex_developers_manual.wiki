@@ -1,8 +1,11 @@
-> [Wiki](Home) > [The Backend System](The-Backend-System) > [Specific Device IOC](Specific-Device-IOC) > [Gas and liquid handling systems](Gas-And-Liquid-Handling-Systems) > [WPI SP2XX Syringe Pump](WPI-SP2XX-Syringe-Pump)
 
-The WPI SP2XX series syringe pump simply infuses and withdraws liquid from the target.
-
-### Connecting the pump
-
-The device requires a specific cable to be connected to a moxa or PC. The cable is grey and has RJ11 to DB9 (female) connections. You should be able to then connect this to a moxa DB9 (male) to RJ45 to communicate with it. The devices front panel will automatically switch to a "Remote" dialog, confirming it is being controlled by the driver.
-
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["WPI SP2XX Syringe Pump"](https://isiscomputinggroup.github.io/ibex_developers_manual/specific_iocs/gas_liquid_handling/WPI-SP2XX-Syringe-Pump)** in the new manual.

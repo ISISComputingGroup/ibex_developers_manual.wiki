@@ -1,9 +1,11 @@
-# Catalytic Flow Reactor
 
-The Catalytic Flow Reactor equipment is a bespoke piece of user equipment that is going to be used on POLARIS. 
-
-It sends a readout (with no command) over serial every 10 seconds, containing 3 numbers - a state number, block number and an indicator on whether or not to start taking data. There is no write control available for this device. 
-
-It has a sub D-9 port for communication, using RS232.
-
-
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["Catalytic Flow Reactor"](https://isiscomputinggroup.github.io/ibex_developers_manual/specific_iocs/other/Catalytic-Flow-Reactor)** in the new manual.

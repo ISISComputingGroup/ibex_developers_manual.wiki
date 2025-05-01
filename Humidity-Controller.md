@@ -1,10 +1,11 @@
-> [Wiki](Home) > [The Backend System](The-Backend-System) > [Specific Device IOC](Specific-Device-IOC) > [Other](Other) > [Humidity Controller](Humidity-Controller)
 
-This program is running on the `imat-messina-detect` pc, it reads the humidity via DDE and writes it into a user pv  `IN:IMAT:PARS:USER:R0`. If the `imat-messina-detect` pc reboots the program will need restarting, the procedure is:
-
-- On `messina` PC open the directory  `c:\Instrument\Apps\EPICS`  in windows explorer
-- Double click on `start_rhcontroller.bat`
-
-This will create a new window with the program running inside it, this window can then be minimised
-
-(NOTE: this was a temporary workaround and will be replaced by a proper WinDDE client solution #4065)
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["Humidity Controller"](https://isiscomputinggroup.github.io/ibex_developers_manual/specific_iocs/other/Humidity-Controller)** in the new manual.

@@ -1,3 +1,11 @@
-> [Wiki](Home) > [Processes](Processes) > [Backlog Preparation](Backlog-Preparation)
 
-This meeting is often called pre-planning. This meeting is just a pre-runner to sprint planning and shares the same process see  [Sprint Planning](Sprint-Planning). 
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["Sprint pre-planning"](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/meetings/Backlog-Preparation)** in the new manual.

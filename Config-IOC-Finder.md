@@ -1,15 +1,11 @@
-Print all IOCs over all configs and components on an instrument or list instruments with a given IOC. 
 
-To use first check out the [config checker repository](https://github.com/ISISComputingGroup/ConfigChecker).
-
-To list all IOCs on all instruments use:
-
-    get_ioc_usage.bat
-
-To list all IOCs on a limited number of instruments:
-
-    get_ioc_usage.bat --instrument <inst1> <inst2>
-
-To list all instruments with a IOC starting with `<ioc>`:
-
-    get_ioc_usage.bat  --ioc <ioc>
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["Config IOC Finder"](https://isiscomputinggroup.github.io/ibex_developers_manual/tools/Config-IOC-Finder)** in the new manual.

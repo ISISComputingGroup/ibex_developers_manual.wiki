@@ -1,9 +1,11 @@
-### FileContentsServer
 
-You can serve the raw contents of files in a directory over EPICS by using the "FileContentsServer" component of https://github.com/ISISComputingGroup/EPICS-FileServer
-
-This is done by calling `FileContentsServerConfigure()`, with an asyn port name as well as a directory path in an `st.cmd` alongside loading `FileContentsServer.db` with the same asyn port name. 
-
-## Device screen
-
-There is an accompanying device screen("File Editor" in the list) for viewing and editing the file served by this mechanism. 
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["Serve file contents over EPICS"](https://isiscomputinggroup.github.io/ibex_developers_manual/iocs/tools/Serve-file-contents-over-EPICS)** in the new manual.

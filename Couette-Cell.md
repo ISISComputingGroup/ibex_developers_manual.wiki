@@ -1,9 +1,11 @@
-> [Wiki](Home) > [The Backend System](The-Backend-System) > [Specific Device IOC](Specific-Device-IOC) > [Rheometers](Rheometers) > [Couette Cell](Couette-Cell)
 
-A couette-cell is a device for measuring properties of fluids see (https://www.isis.stfc.ac.uk/Pages/Unilever-Extensional-Shear-Cell.aspx). It is based on a mclennan motor running in one of three modes:
-
-1. Go to a position (either relative to the current position or an absolute position
-1. Spin at a constant velocity
-1. Move between two positions (in this mode the readbacks will stop working because the mclennan is busy)
-
-This is currently an LVDCOM device.
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["Couette Cell"](https://isiscomputinggroup.github.io/ibex_developers_manual/specific_iocs/rheometers/Couette-Cell)** in the new manual.

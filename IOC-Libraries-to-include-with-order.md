@@ -1,14 +1,11 @@
-The following is a list of libraries to include and their order for different record types. These are added to the build.mak in the src directory of the ioc app. The order is important in the static build.
 
-# In general
-1. seq and pv should be listed last as any module may add sequencer support at some point
-1. calc now depends on sscan so must be listed before sscan (it also depends on seq and pv too)
-
-# specific rules
-
-## Lib section
-
-1. `scalc`: $(APPNAME)_LIBS += calc sscan
-
-## DBD section
-1. `scalc`: $(APPNAME)_DBD += calcSupport.dbd
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["IOC Libraries to include with order"](https://isiscomputinggroup.github.io/ibex_developers_manual/iocs/compiling/IOC-Libraries-to-include-with-order)** in the new manual.

@@ -1,9 +1,11 @@
-- [Danfysik](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/Danfysik)
-- [TDK Lambda Genesys](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/TDK-Lambda-Genesys)
-- [Riken front end magnets](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/Riken-power-supplies)
-- [Muon zero field controller](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/Zero-field-controller)
-- [MuSR steering magnets](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/MuSR-Steering-Magnets)
-- [HTS Magnet](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/HTS-Magnet)
-- [Group3 Hall Probe (used in HIFI zero-field)](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/Group3-Hall-Probe)
 
-For information about cryomagnets, see [cryogenics:magnets](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/Cryogenics#cryomagnets-cryogenically-cooled-superconducting-magnets)
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["Magnets & Large Power Supplies"](https://isiscomputinggroup.github.io/ibex_developers_manual/specific_iocs/Magnets)** in the new manual.

@@ -1,7 +1,11 @@
-> [Wiki](Home) > [The Backend System](The-Backend-System) > [Specific Device IOC](Specific-Device-IOC) > [Other](Other) > [Gamry](Gamry)
 
-The Gamry IOC controls and in-house developed device. This device controls a Gamry via its interface communication port. This was last used on IMAT and work can be seen in the following issue:  [#2642](https://github.com/ISISComputingGroup/IBEX/issues/2642)  
-
-Currently there is no specific device driver for these series of devices.
-
-
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["Gamry"](https://isiscomputinggroup.github.io/ibex_developers_manual/specific_iocs/other/Gamry)** in the new manual.

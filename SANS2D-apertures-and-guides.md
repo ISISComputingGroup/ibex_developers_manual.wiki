@@ -1,3 +1,11 @@
-> [Wiki](Home) > [The Backend System](The-Backend-System) > [Specific Device IOC](Specific-Device-IOC) > [Miscellaneous motion control](Miscellaneous-Motion-Control) > [SANS2D Apertures and Guides](SANS2D-apertures-and-guides)
 
-The SANS2D apertures and guides are a set of 5 apertures, driven by a Galil, and 5 guides that are controlled by a [Beckhoff](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/Beckhoff). The Beckhoff is controlling a set of Stober drives to actually move the devices. A [motion set points](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/Motion-Set-points) configuration is used to set all apertures/guides to go to set positions. They use absolute encoders and so do not need to be homed.
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["SANS2D Apertures and Guides"](https://isiscomputinggroup.github.io/ibex_developers_manual/specific_iocs/motor_extensions/SANS2D-apertures-and-guides)** in the new manual.

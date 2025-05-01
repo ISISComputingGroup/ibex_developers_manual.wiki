@@ -1,14 +1,11 @@
-To find what the current archiver rate is on a given machine use `...EPICS/utils/archive_rates.py` in an EPICS terminal.
 
-```
-usage: archive_rates.py [-h] [--host HOST] [--poll POLL] [--sum] [--show SHOW]
-
-Set query options
-
-optional arguments:
-  -h, --help   show this help message and exit
-  --host HOST  Host (default: localhost)
-  --poll POLL  Poll rate (default: 30)
-  --sum        Sum values (default: False)
-  --show SHOW  How many pvs to show (default: all)
-```
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["Archive Rates"](https://isiscomputinggroup.github.io/ibex_developers_manual/tools/archive_tools/archive-rates)** in the new manual.

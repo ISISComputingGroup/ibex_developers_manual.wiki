@@ -1,17 +1,11 @@
-> [Wiki](Home) > [Project tools](Project-tools) > Working with Git and GitHub
 
-* [Getting Started with Git](Getting-started-with-Git-and-GitHub)
-
-* [Git Workflow](Git-workflow)
-
-* [Useful Git Commands](Git-Commands)
-
-* [Adding new modules](Adding-new-modules-via-Git)
-
-* [Cleaning your system](Git-Cleanup)
-
-* [Adding a new local git repository](New-Local-Git-Repository)
-
-* [Common cross repository tasks using Repo Tools](git-hub-repo-tools)
-
-* [Steps to make ssh key authentication work with our workflows](Making-the-IBEX-workflow-work-with-SSH-authentication)
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["Git and Github"](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/Git-and-GitHub)** in the new manual.

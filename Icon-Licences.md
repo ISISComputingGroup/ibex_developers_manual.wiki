@@ -1,7 +1,11 @@
-# Icon Licences
 
-Icon licences are available to view in the IBEX GUI from the `Help -> Icon Licences` dialog on the main window.
-
-## Crediting icon licences
-
-When adding new icons ensure that the correct licence is included in the icon licences file. This is located at `uk.ac.stfc.isis.ibex.e4.ui.help.resources/iconlicences.txt`. The icon licences file is structured so that each package has a subsection with a path to the icons resource folder. The icons name must be listed and the associated licence.
+> [!IMPORTANT]
+> **The IBEX Developer's manual has moved!**
+>
+> In May 2025 the developer's manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_developers_manual/](https://isiscomputinggroup.github.io/ibex_developers_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (May 2025), this page was moved to a page titled **["Icon Licences"](https://isiscomputinggroup.github.io/ibex_developers_manual/client/misc/Icon-Licences)** in the new manual.
